@@ -37,11 +37,14 @@ The application integrates with the **FIPE API** to retrieve vehicle information
 
 The project follows a layered architecture for better organization and maintainability:
 
+```
 src/main/java
 └── br.com.luiz.tabelaFipe
     ├── model # Domain models and DTOs
     ├── service # API client and JSON converters (with Jackson)
     └── principal # Spring Boot main class
+
+```
 
 ---
 
@@ -108,7 +111,6 @@ Once the application is running, follow the instructions provided in the console
 
 ## External API
 
-This project consumes data from the public FIPE API:
-[FIPE API](https://deividfortuna.github.io/fipe/)
+This project consumes data from the public [FIPE API](https://deividfortuna.github.io/fipe/):
 - Provides vehicle pricing and identification data for the Brazilian market
 - No authentication is required
